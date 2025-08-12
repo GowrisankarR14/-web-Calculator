@@ -1,0 +1,60 @@
+
+    body {
+        margin: 0;
+        height: 80vh; 
+        display: flex;
+        justify-content: right;
+        margin-right: 130px;
+        align-items: center;
+        background-color: rgb(130, 0, 0);
+        font-family: Arial, sans-serif;
+        background-image: url(cal\ lo.jpg);
+        background-size: 100%;
+    
+
+    }
+
+.zomee {
+    color: rgb(201, 26, 26);
+}
+.tucher {
+    color: orange;
+}
+  table{
+    width: 150px;
+    height: 150px;
+    background: rgb(233, 76, 144);
+    transition: width s;
+    
+  }
+   button{
+    width: 25px;
+    height:25px;
+    background-color: rgb(237, 221, 9)rgb(201, 26, 26) rgb(36, 237, 9)rgb(245, 202, 225);
+    animation-name: gowri;
+    animation-duration: 4s;
+    transform: rotate(-45deg);
+    margin-left: 5px;
+  }
+  
+  @keyframes example {
+    0%   {background-color: red;}
+    25%  {background-color: yellow;}
+    50%  {background-color: blue;}
+    100% {background-color: green;}
+  }
+  #button:active{
+      background-color: rgb(3, 11, 255);
+  }
+  button:hover{
+      background-color: rgb(215, 146, 221);
+  }
+  input{
+      height: 30px;
+        width: 250px;
+        border-radius: 20px;
+        background-color: rgb(245, 202, 225);
+        
+        
+    }
+    
